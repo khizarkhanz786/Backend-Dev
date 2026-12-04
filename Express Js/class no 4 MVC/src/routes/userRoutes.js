@@ -1,6 +1,10 @@
 import express from "express";
-import { getAllUsers } from "../controllers/userController.js";
+import { getAllUsers , updateUser } from "../controllers/userController.js";
+
+
 const router = express.Router();
+
 router.get("/", getAllUsers);
+router.put("/", updateUser);
 
 export default router;

@@ -14,6 +14,7 @@ app.use(express.json());
 app.use("/api/auth" , authRoutes)
 // user
 app.use("/api/users" , usersRoutes)
+
 app.get("/api/health", (req, res) => {
     res.status(200).json({
         status : "true",
